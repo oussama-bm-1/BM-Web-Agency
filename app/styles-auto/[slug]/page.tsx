@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, CarFront, Check, ChevronDown, Fuel, Gauge, MapPin, Menu, MessageCircle, Phone, ShieldCheck, Star, Users } from "lucide-react";
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, CarFront, Check, Fuel, Gauge, MapPin, MessageCircle, ShieldCheck, Users } from "lucide-react";
 
 const wa="https://wa.me/212677761264?text=Bonjour%2C%20je%20souhaite%20une%20d%C3%A9mo%20de%20site%20de%20location.";
 const cars=[
@@ -24,7 +24,7 @@ const configs=[
  {slug:"ibram",name:"Ibram Car",ref:"ibramcar.com",kind:"Le moteur de recherche",theme:"ibram"}
 ];
 export function generateStaticParams(){return configs.map(x=>({slug:x.slug}));}
-function CarCard({car,index=0,compact=false}:{car:typeof cars[number],index?:number,compact?:boolean}){return <article className={`dc-car ${compact?"compact":""}`}><div className={`dc-car-photo photo-${index%6}`}><span className="dc-car-tag">{car.kind}</span><CarFront size={compact?66:112} strokeWidth={.65}/></div><div className="dc-car-info"><small>{car.kind}</small><h3>{car.name}</h3><div className="dc-car-spec"><span><Users size={12}/>{car.seats} places</span><span><Fuel size={12}/>{car.fuel}</span><span><Gauge size={12}/>{car.gear}</span></div><div className="dc-car-price"><strong>{car.price} DH</strong><span>/ jour · prix indicatif</span><a href={wa} target="_blank" rel="noreferrer">Réserver <ArrowUpRight size={13}/></a></div></div></article>}
+function CarCard({car,index=0,compact=false}:{car:(typeof cars)[number],index?:number,compact?:boolean}){return <article className={`dc-car ${compact?"compact":""}`}><div className={`dc-car-photo photo-${index%6}`}><span className="dc-car-tag">{car.kind}</span><CarFront size={compact?66:112} strokeWidth={.65}/></div><div className="dc-car-info"><small>{car.kind}</small><h3>{car.name}</h3><div className="dc-car-spec"><span><Users size={12}/>{car.seats} places</span><span><Fuel size={12}/>{car.fuel}</span><span><Gauge size={12}/>{car.gear}</span></div><div className="dc-car-price"><strong>{car.price} DH</strong><span>/ jour · prix indicatif</span><a href={wa} target="_blank" rel="noreferrer">Réserver <ArrowUpRight size={13}/></a></div></div></article>}
 function BookingBar(){return <form className="dc-booking" action="#flotte"><label><MapPin/>Lieu de départ<select defaultValue="Rabat"><option>Rabat</option><option>Casablanca</option><option>Marrakech</option></select></label><label><CalendarDays/>Départ<input type="date"/></label><label><CalendarDays/>Retour<input type="date"/></label><button type="submit">Rechercher <ArrowRight size={15}/></button></form>}
 function Fleet({count=3,layout=""}:{count?:number,layout?:string}){return <div className={`dc-fleet ${layout}`}>{cars.slice(0,count).map((c,i)=><CarCard key={c.name} car={c} index={i}/>)}</div>}
 function Benefits(){return <div className="dc-benefits"><span><ShieldCheck/>Location en toute confiance</span><span><Check/>Tarifs transparents</span><span><MessageCircle/>Assistance WhatsApp</span><span><MapPin/>Livraison sur demande</span></div>}
