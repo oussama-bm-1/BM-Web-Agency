@@ -1,6 +1,5 @@
 import {
   ArrowDownRight,
-  ArrowRight,
   ArrowUpRight,
   Check,
   Code2,
@@ -12,7 +11,6 @@ import {
   Rocket,
   ShieldCheck,
   Sparkles,
-  X,
 } from "lucide-react";
 
 const services = [
@@ -90,21 +88,21 @@ export default function Home() {
         <p className="projects-note">Quelques univers parmi ceux que nous pouvons imaginer ensemble.</p>
       </section>
 
-      <section className="manifesto"><div className="manifesto-inner"><SectionLabel>NOTRE CONVICTION</SectionLabel><p>Un site web n'est pas juste une vitrine.<br />C'est votre <em>meilleur commercial,</em><br />disponible <em>24h/24.</em></p><div className="manifesto-sign">BM<span>.</span> <small>WEB AGENCY</small></div></div></section>
+      <section className="manifesto"><div className="manifesto-inner"><SectionLabel>NOTRE CONVICTION</SectionLabel><p>Un site web n&apos;est pas juste une vitrine.<br />C&apos;est votre <em>meilleur commercial,</em><br />disponible <em>24h/24.</em></p><div className="manifesto-sign">BM<span>.</span> <small>WEB AGENCY</small></div></div></section>
 
       <section className="section pricing" id="tarifs">
         <div className="section-heading"><div><SectionLabel>DES OFFRES TRANSPARENTES</SectionLabel><h2>Un bon départ.<br /><em>Au bon prix.</em></h2></div><p>Des bases claires pour avancer sereinement. Chaque devis est ajusté selon le contenu et les fonctionnalités de votre projet.</p></div>
         <div className="pricing-grid">{plans.map((plan) => <article className={`price-card ${plan.featured ? "featured" : ""}`} key={plan.name}>{plan.featured && <span className="popular">LE PLUS CHOISI</span>}<span className="plan-name">{plan.name}</span><p>{plan.desc}</p><div className="price"><strong>{plan.price}</strong>{plan.price !== "À partir de 7 000" && <span>DH</span>}</div><div className="price-divider" /><ul>{plan.items.map((item) => <li key={item}><Check size={15} />{item}</li>)}</ul><a className={plan.featured ? "button button-gold" : "button button-outline"} href="#contact">Choisir cette offre <ArrowUpRight size={15} /></a></article>)}</div>
-        <p className="pricing-footnote">Prix indicatifs en dirhams marocains. Hébergement, nom de domaine et fonctionnalités spécifiques peuvent faire l'objet d'un devis séparé.</p>
+        <p className="pricing-footnote">Prix indicatifs en dirhams marocains. Hébergement, nom de domaine et fonctionnalités spécifiques peuvent faire l&apos;objet d&apos;un devis séparé.</p>
       </section>
 
       <section className="section approach" id="approche">
         <div className="section-heading"><div><SectionLabel>SIMPLE. CLAIR. EFFICACE.</SectionLabel><h2>De la première idée<br /><em>au premier clic.</em></h2></div><p>Pas de complexité inutile. Vous savez où on va, comment on y arrive et ce que vous recevez.</p></div>
         <div className="process-list">{process.map(([number, title, text]) => <article className="process-item" key={number}><span className="process-number">{number}</span><h3>{title}</h3><p>{text}</p><ArrowUpRight size={18} /></article>)}</div>
-        <div className="values-row"><div><ShieldCheck /><strong>Fiable & sécurisé</strong><span>Les bonnes pratiques dès le départ.</span></div><div><Rocket /><strong>Rapide & performant</strong><span>Une expérience fluide sur chaque écran.</span></div><div><Sparkles /><strong>Fait avec intention</strong><span>Chaque détail a une raison d'être.</span></div></div>
+        <div className="values-row"><div><ShieldCheck /><strong>Fiable & sécurisé</strong><span>Les bonnes pratiques dès le départ.</span></div><div><Rocket /><strong>Rapide & performant</strong><span>Une expérience fluide sur chaque écran.</span></div><div><Sparkles /><strong>Fait avec intention</strong><span>Chaque détail a une raison d&apos;être.</span></div></div>
       </section>
 
-      <section className="contact-section" id="contact"><div className="contact-glow" /><div className="contact-content"><SectionLabel>ON PASSE À L'ACTION ?</SectionLabel><h2>Votre prochain site<br />commence par <em>un échange.</em></h2><p>Racontez-nous votre idée. On vous répond avec une première direction et les prochaines étapes.</p><a className="button button-gold button-large" href="https://wa.me/212677761264?text=Bonjour%20BM%20Web%20Agency%2C%20je%20souhaite%20discuter%20de%20mon%20projet." target="_blank" rel="noreferrer">Discuter sur WhatsApp <MessageCircle size={17} /></a><span className="contact-note">Sans engagement · Réponse personnalisée</span></div><div className="contact-side">LET'S BUILD<br /><span>WHAT'S NEXT.</span><b>BM.</b></div></section>
+      <section className="contact-section" id="contact"><div className="contact-glow" /><div className="contact-content"><SectionLabel>ON PASSE À L'ACTION ?</SectionLabel><h2>Votre prochain site<br />commence par <em>un échange.</em></h2><p>Racontez-nous votre idée. On vous répond avec une première direction et les prochaines étapes.</p><a className="button button-gold button-large" href="https://wa.me/212677761264?text=Bonjour%20BM%20Web%20Agency%2C%20je%20souhaite%20discuter%20de%20mon%20projet." target="_blank" rel="noreferrer">Discuter sur WhatsApp <MessageCircle size={17} /></a><span className="contact-note">Sans engagement · Réponse personnalisée</span></div><div className="contact-side">LET&apos;S BUILD<br /><span>WHAT'S NEXT.</span><b>BM.</b></div></section>
 
       <footer className="footer"><a className="brand" href="#"><span className="brand-mark">BM<span>.</span></span><span className="brand-caption">WEB AGENCY</span></a><p>Des expériences web qui font la différence.</p><div className="footer-right"><a href="#expertise">Expertises</a><a href="#projets">Projets</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BM Web Agency. Tous droits réservés.</span><span>CONÇU AVEC INTENTION AU MAROC <span className="gold">✳</span></span><a href="#">Retour en haut ↑</a></div></footer>
     </main>
