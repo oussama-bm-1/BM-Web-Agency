@@ -1,110 +1,38 @@
-import {
-  ArrowDownRight,
-  ArrowUpRight,
-  Check,
-  Code2,
-  Layers3,
-  Menu,
-  MessageCircle,
-  MousePointer2,
-  Palette,
-  Rocket,
-  ShieldCheck,
-  Sparkles,
-} from "lucide-react";
+import Link from "next/link";
+import { ArrowDown, ArrowRight, ArrowUpRight, Check, Code2, Layers3, Palette, Rocket, ShieldCheck, Sparkles, Store, CalendarDays, Building2, Camera, Utensils, MonitorSmartphone, LayoutTemplate, type LucideIcon } from "lucide-react";
+import { agencyServices } from "./data/services";
 
-const services = [
-  { number: "01", title: "Sites vitrines", text: "Une présence en ligne élégante qui inspire confiance et transforme vos visiteurs en clients.", icon: Layers3 },
-  { number: "02", title: "E-commerce", text: "Une boutique en ligne fluide, pensée pour vendre simplement et accompagner votre croissance.", icon: MousePointer2 },
-  { number: "03", title: "Applications web", text: "Des outils digitaux sur mesure pour simplifier vos opérations et vos expériences.", icon: Code2 },
-  { number: "04", title: "Design & identité", text: "Une direction artistique cohérente pour donner à votre marque une vraie personnalité.", icon: Palette },
-];
-
-const projects = [
-  { type: "AUTOMOBILE · SITE VITRINE", name: "Dodge Car", desc: "L'expérience premium de la location automobile.", tag: "Automobile", visual: "car" },
-  { type: "HOSPITALITY · BOOKING", name: "Maison d'ailleurs", desc: "Une expérience digitale pensée pour l'accueil.", tag: "Hôtellerie", visual: "hotel" },
-  { type: "COMMERCE · E-SHOP", name: "Atelier N°8", desc: "Une boutique élégante au service du produit.", tag: "E-commerce", visual: "shop" },
-];
-
+const icons: LucideIcon[] = [MonitorSmartphone, Layers3, Store, CalendarDays, Building2, Camera, Utensils, LayoutTemplate, Sparkles, Code2];
 const plans = [
-  { name: "Essentiel", price: "2 500", desc: "Pour lancer votre présence en ligne avec style.", items: ["Landing page professionnelle", "Design responsive", "Formulaire de contact", "Optimisation SEO de base"], featured: false },
-  { name: "Business", price: "4 500", desc: "Pour présenter votre activité et convaincre.", items: ["Jusqu'à 6 pages", "Design premium sur mesure", "WhatsApp & formulaire", "SEO technique de base", "Formation à la prise en main"], featured: true },
-  { name: "Sur mesure", price: "À partir de 7 000", desc: "Pour les projets qui ont besoin de plus.", items: ["Fonctionnalités personnalisées", "E-commerce ou réservation", "Dashboard selon le besoin", "Accompagnement dédié", "Évolutivité & performance"], featured: false },
+  { name: "Essentiel", price: "2 500", desc: "Une présence professionnelle pour bien démarrer.", features: ["Landing page ou site vitrine compact", "Design responsive personnalisé", "Contact & WhatsApp", "SEO de base", "Mise en ligne"], featured: false },
+  { name: "Business", price: "4 500", desc: "Un site complet pour développer votre activité.", features: ["Jusqu'à 6 pages", "Design premium sur mesure", "Formulaire de devis", "SEO technique essentiel", "Formation à la prise en main"], featured: true },
+  { name: "Premium", price: "7 000+", desc: "Un projet plus ambitieux, adapté à vos objectifs.", features: ["E-commerce ou réservation", "Fonctionnalités personnalisées", "Architecture évolutive", "Accompagnement dédié", "Devis détaillé selon besoin"], featured: false },
 ];
-
-const process = [
-  ["01", "Échange", "On prend le temps de comprendre votre activité, vos objectifs et vos clients."],
-  ["02", "Conception", "On définit la structure, le style visuel et l'expérience de votre futur site."],
-  ["03", "Développement", "On transforme le concept en un site rapide, responsive et soigné."],
-  ["04", "Lancement", "On vérifie chaque détail avant la mise en ligne et on vous accompagne."],
+const steps = [["01","Échange","Nous comprenons votre activité, vos objectifs et vos clients."],["02","Direction créative","Nous définissons la structure, le style et l'expérience."],["03","Développement","Nous construisons un site rapide, responsive et soigné."],["04","Lancement","Nous testons, mettons en ligne et vous accompagnons."]];
+const faqs = [
+ ["Combien coûte la création d'un site web ?","Les premières offres commencent à 2 000 DH. Le tarif final dépend du nombre de pages, des contenus et des fonctionnalités. Nous établissons un devis clair avant de commencer."],
+ ["Combien de temps faut-il pour créer mon site ?","Une landing page peut prendre quelques jours. Un site vitrine prend généralement 1 à 2 semaines. Les projets e-commerce ou sur mesure demandent davantage de temps."],
+ ["Le site sera-t-il adapté aux téléphones ?","Oui. Tous les projets sont conçus pour fonctionner sur mobile, tablette et ordinateur."],
+ ["Puis-je modifier mon site après sa livraison ?","Oui. Selon le projet, nous pouvons prévoir une interface de gestion ou vous accompagner pour les mises à jour."],
+ ["L'hébergement et le nom de domaine sont-ils inclus ?","Ils sont précisés dans le devis. Les frais récurrents éventuels sont séparés du prix de création."],
 ];
-
-function SectionLabel({ children }: { children: React.ReactNode }) {
-  return <div className="section-label"><span />{children}</div>;
-}
 
 export default function Home() {
-  return (
-    <main>
-      <div className="announcement"><Sparkles size={13} /> Votre prochain projet mérite une présence digitale à sa hauteur. <a href="#contact">Parlons-en <ArrowUpRight size={12} /></a></div>
-      <header className="site-header">
-        <a className="brand" href="#" aria-label="BM Web Agency, accueil"><span className="brand-mark">BM<span>.</span></span><span className="brand-caption">WEB AGENCY</span></a>
-        <nav className="desktop-nav" aria-label="Navigation principale">
-          <a href="#expertise">Expertises</a><a href="#projets">Projets</a><a href="#tarifs">Tarifs</a><a href="#approche">Notre approche</a>
-        </nav>
-        <a className="header-cta" href="#contact">Démarrer un projet <ArrowUpRight size={15} /></a>
-        <a className="mobile-menu" href="#contact" aria-label="Aller au contact"><Menu /></a>
-      </header>
-
-      <section className="hero">
-        <div className="hero-grid" />
-        <div className="hero-copy">
-          <div className="eyebrow"><span className="pulse" /> STUDIO DIGITAL INDÉPENDANT · MAROC</div>
-          <h1>Le digital<br />avec <em>du caractère.</em></h1>
-          <p className="hero-text">Nous imaginons et développons des expériences web élégantes, performantes et pensées pour faire avancer votre activité.</p>
-          <div className="hero-actions"><a className="button button-gold" href="#contact">Parlons de votre projet <ArrowUpRight size={16} /></a><a className="text-link" href="#projets">Découvrir nos réalisations <ArrowDownRight size={15} /></a></div>
-          <div className="hero-proof"><div className="proof-avatars"><span>B</span><span>M</span><span>+</span></div><p><strong>Du concept au lancement</strong><br />Un interlocuteur, une vision, un résultat.</p></div>
-        </div>
-        <div className="hero-art" aria-label="Composition abstraite dorée représentant la création digitale">
-          <div className="orbit orbit-one" /><div className="orbit orbit-two" /><div className="orbit orbit-three" />
-          <div className="art-core"><span className="core-small">BM</span><span className="core-large">WEB<span>.</span></span><span className="core-bottom">MADE TO MATTER</span></div>
-          <div className="floating-card card-top"><span className="tiny-dot" /> DESIGN PREMIUM <ArrowUpRight size={13} /></div>
-          <div className="floating-card card-bottom"><Rocket size={15} /><span>Built for growth</span><span className="card-lines">▰ ▰ ▰</span></div>
-          <div className="art-cross cross-one">✳</div><div className="art-cross cross-two">✳</div>
-        </div>
-        <div className="hero-bottom"><span>01 / 04</span><span>SCROLL POUR EXPLORER</span><span className="scroll-line" /></div>
-      </section>
-
-      <section className="trust-strip"><span>DES IDÉES CLAIRES.</span><span>UN DESIGN FORT.</span><span>UN CODE SOLIDE.</span><span>DES RÉSULTATS CONCRETS.</span></section>
-
-      <section className="section expertise" id="expertise">
-        <div className="section-heading"><div><SectionLabel>CE QUE NOUS FAISONS</SectionLabel><h2>Votre vision.<br /><em>Notre terrain de jeu.</em></h2></div><p>Chaque projet est différent. Notre mission reste la même : créer un outil digital utile, beau et efficace.</p></div>
-        <div className="service-grid">{services.map((service) => { const Icon = service.icon; return <article className="service-card" key={service.number}><div className="service-top"><span>{service.number}</span><Icon size={21} strokeWidth={1.4} /></div><h3>{service.title}</h3><p>{service.text}</p><a href="#contact" aria-label={`Discuter de ${service.title}`}><ArrowUpRight size={17} /></a></article>; })}</div>
-      </section>
-
-      <section className="section projects" id="projets">
-        <div className="section-heading"><div><SectionLabel>SÉLECTION DE PROJETS</SectionLabel><h2>Du beau, oui.<br /><em>Mais surtout du sens.</em></h2></div><a className="text-link" href="#contact">Vous avez une idée ? <ArrowUpRight size={16} /></a></div>
-        <div className="project-grid">{projects.map((project, index) => <article className={`project-card project-${project.visual}`} key={project.name}><div className="project-visual"><div className="mock-browser"><div className="browser-bar"><i /><i /><i /><span>{project.tag.toLowerCase()}.ma</span></div><div className="mock-content"><span className="mock-kicker">{index === 0 ? "DRIVE YOUR MOMENT" : index === 1 ? "A PLACE TO FEEL" : "OBJECTS WITH SOUL"}</span><strong>{project.name}</strong><small>{project.desc}</small><b>{index === 0 ? "EXPLORE THE FLEET ↗" : index === 1 ? "DÉCOUVRIR ↗" : "SHOP NOW ↗"}</b></div></div><span className="project-index">0{index + 1}</span></div><div className="project-info"><div><span>{project.type}</span><h3>{project.name}</h3><p>{project.desc}</p></div><a href="#contact" aria-label={`Créer un projet comme ${project.name}`}><ArrowUpRight /></a></div></article>)}</div>
-        <p className="projects-note">Quelques univers parmi ceux que nous pouvons imaginer ensemble.</p>
-      </section>
-
-      <section className="manifesto"><div className="manifesto-inner"><SectionLabel>NOTRE CONVICTION</SectionLabel><p>Un site web n&apos;est pas juste une vitrine.<br />C&apos;est votre <em>meilleur commercial,</em><br />disponible <em>24h/24.</em></p><div className="manifesto-sign">BM<span>.</span> <small>WEB AGENCY</small></div></div></section>
-
-      <section className="section pricing" id="tarifs">
-        <div className="section-heading"><div><SectionLabel>DES OFFRES TRANSPARENTES</SectionLabel><h2>Un bon départ.<br /><em>Au bon prix.</em></h2></div><p>Des bases claires pour avancer sereinement. Chaque devis est ajusté selon le contenu et les fonctionnalités de votre projet.</p></div>
-        <div className="pricing-grid">{plans.map((plan) => <article className={`price-card ${plan.featured ? "featured" : ""}`} key={plan.name}>{plan.featured && <span className="popular">LE PLUS CHOISI</span>}<span className="plan-name">{plan.name}</span><p>{plan.desc}</p><div className="price"><strong>{plan.price}</strong>{plan.price !== "À partir de 7 000" && <span>DH</span>}</div><div className="price-divider" /><ul>{plan.items.map((item) => <li key={item}><Check size={15} />{item}</li>)}</ul><a className={plan.featured ? "button button-gold" : "button button-outline"} href="#contact">Choisir cette offre <ArrowUpRight size={15} /></a></article>)}</div>
-        <p className="pricing-footnote">Prix indicatifs en dirhams marocains. Hébergement, nom de domaine et fonctionnalités spécifiques peuvent faire l&apos;objet d&apos;un devis séparé.</p>
-      </section>
-
-      <section className="section approach" id="approche">
-        <div className="section-heading"><div><SectionLabel>SIMPLE. CLAIR. EFFICACE.</SectionLabel><h2>De la première idée<br /><em>au premier clic.</em></h2></div><p>Pas de complexité inutile. Vous savez où on va, comment on y arrive et ce que vous recevez.</p></div>
-        <div className="process-list">{process.map(([number, title, text]) => <article className="process-item" key={number}><span className="process-number">{number}</span><h3>{title}</h3><p>{text}</p><ArrowUpRight size={18} /></article>)}</div>
-        <div className="values-row"><div><ShieldCheck /><strong>Fiable & sécurisé</strong><span>Les bonnes pratiques dès le départ.</span></div><div><Rocket /><strong>Rapide & performant</strong><span>Une expérience fluide sur chaque écran.</span></div><div><Sparkles /><strong>Fait avec intention</strong><span>Chaque détail a une raison d&apos;être.</span></div></div>
-      </section>
-
-      <section className="contact-section" id="contact"><div className="contact-glow" /><div className="contact-content"><SectionLabel>ON PASSE À L&apos;ACTION ?</SectionLabel><h2>Votre prochain site<br />commence par <em>un échange.</em></h2><p>Racontez-nous votre idée. On vous répond avec une première direction et les prochaines étapes.</p><a className="button button-gold button-large" href="https://wa.me/212677761264?text=Bonjour%20BM%20Web%20Agency%2C%20je%20souhaite%20discuter%20de%20mon%20projet." target="_blank" rel="noreferrer">Discuter sur WhatsApp <MessageCircle size={17} /></a><span className="contact-note">Sans engagement · Réponse personnalisée</span></div><div className="contact-side">LET&apos;S BUILD<br /><span>WHAT&apos;S NEXT.</span><b>BM.</b></div></section>
-
-      <footer className="footer"><a className="brand" href="#"><span className="brand-mark">BM<span>.</span></span><span className="brand-caption">WEB AGENCY</span></a><p>Des expériences web qui font la différence.</p><div className="footer-right"><a href="#expertise">Expertises</a><a href="#projets">Projets</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BM Web Agency. Tous droits réservés.</span><span>CONÇU AVEC INTENTION AU MAROC <span className="gold">✳</span></span><a href="#">Retour en haut ↑</a></div></footer>
-    </main>
-  );
+ const wa = "https://wa.me/212677761264?text=Bonjour%20BM%20Web%20Agency%2C%20je%20souhaite%20discuter%20de%20mon%20projet.";
+ return <main>
+  <div className="announcement"><Sparkles size={13}/> Studio web indépendant · Maroc <span>—</span> Disponibilités ouvertes pour nouveaux projets</div>
+  <header className="site-header"><Link className="brand" href="#"><span className="brand-mark">BM<span>.</span></span><span className="brand-caption">WEB AGENCY</span></Link><nav className="desktop-nav"><a href="#expertises">Expertises</a><a href="#catalogue">Nos solutions</a><a href="#projets">Projets</a><a href="#tarifs">Tarifs</a><a href="#faq">FAQ</a></nav><a className="header-cta" href="#contact">Parlons de votre projet <ArrowUpRight size={15}/></a><a className="mobile-menu" href="#catalogue">Explorer <ArrowDown size={16}/></a></header>
+  <section className="hero"><div className="hero-grid"/><div className="hero-copy"><div className="eyebrow"><span className="pulse"/> STRATÉGIE · DESIGN · DÉVELOPPEMENT</div><h1>Votre ambition<br/>mérite un site<br/><em>à sa hauteur.</em></h1><p className="hero-text">Nous créons des sites web élégants, rapides et utiles. De la première idée à la mise en ligne, chaque détail sert votre marque et vos objectifs.</p><div className="hero-actions"><a className="button button-gold" href={wa} target="_blank" rel="noreferrer">Démarrer mon projet <ArrowUpRight size={16}/></a><a className="text-link" href="#catalogue">Explorer nos solutions <ArrowDown size={15}/></a></div><div className="hero-proof"><div className="proof-avatars"><span>B</span><span>M</span><span>+</span></div><p><strong>Un accompagnement direct</strong><br/>Un interlocuteur, de la conception au lancement.</p></div></div><div className="hero-art"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="orbit orbit-three"/><div className="art-core"><span className="core-small">BM</span><span className="core-large">WEB<span>.</span></span><span className="core-bottom">DIGITAL STUDIO</span></div><div className="floating-card card-top"><span className="tiny-dot"/> DESIGN SUR MESURE <ArrowUpRight size={13}/></div><div className="floating-card card-bottom"><Rocket size={15}/><span>Built for your growth</span></div><div className="art-cross cross-one">✳</div><div className="art-cross cross-two">✳</div></div><div className="hero-bottom"><span>01 / 04</span><span>SCROLL POUR EXPLORER</span><span className="scroll-line"/></div></section>
+  <section className="trust-strip"><span>DESIGN SOIGNÉ</span><span>CODE SOLIDE</span><span>EXPÉRIENCE FLUIDE</span><span>OBJECTIFS CONCRETS</span></section>
+  <section className="section expertise" id="expertises"><div className="section-heading"><div><SectionLabel>CE QUE NOUS FAISONS</SectionLabel><h2>Du premier pixel<br/><em>au résultat concret.</em></h2></div><p>Un bon site doit être beau, clair et surtout utile. Nous réunissons stratégie, design et développement dans une seule démarche.</p></div><div className="service-grid">{[["01","Stratégie digitale","Une structure pensée autour de vos clients.",Layers3],["02","Design UI / UX","Une identité cohérente et une navigation intuitive.",Palette],["03","Développement web","Des interfaces rapides, responsive et fiables.",Code2],["04","Performance & SEO","Les bonnes bases pour être visible et efficace.",Rocket]].map(([n,t,d,I])=>{const Icon=I as LucideIcon;return <article className="service-card" key={n as string}><div className="service-top"><span>{n as string}</span><Icon size={21} strokeWidth={1.4}/></div><h3>{t as string}</h3><p>{d as string}</p><a href="#contact"><ArrowUpRight size={17}/></a></article>})}</div></section>
+  <section className="section catalogue" id="catalogue"><div className="section-heading"><div><SectionLabel>10 SOLUTIONS POUR VOS IDÉES</SectionLabel><h2>Quel site voulez-vous<br/><em>mettre au monde ?</em></h2></div><p>Parcourez nos formats de création. Chaque solution peut être adaptée à votre identité, vos contenus et vos objectifs.</p></div><div className="catalogue-grid">{agencyServices.map((service,i)=>{const Icon=icons[i];return <article className="catalogue-card" key={service.slug}><div className="catalogue-card-top"><span>{service.number} / 10</span><Icon size={23}/></div><span className="catalogue-category">{service.category}</span><h3>{service.title}</h3><p>{service.short}</p><div className="catalogue-card-bottom"><strong>{service.price}</strong><div><Link href={`/services/${service.slug}`}>Détails <ArrowUpRight size={14}/></Link><Link href={`/demos/${service.slug}`}>Demo <ArrowUpRight size={14}/></Link></div></div></article>})}</div></section>
+  <section className="projects section" id="projets"><div className="section-heading"><div><SectionLabel>UN APERÇU DE NOS UNIVERS</SectionLabel><h2>Des concepts qui<br/><em>prennent forme.</em></h2></div><p>Exemples de directions créatives possibles. Ces aperçus sont des concepts de démonstration, pas des références clients publiées.</p></div><div className="project-grid"><article className="project-card"><div className="project-visual project-car"><div className="mock-browser"><div className="browser-bar"><i/><i/><i/><span>automobile.ma</span></div><div className="mock-content"><span className="mock-kicker">DRIVE YOUR MOMENT</span><strong>Prestige<br/>on demand.</strong><small>Une expérience automobile premium.</small><b>EXPLORER ↗</b></div></div></div><div className="project-info"><div><span>AUTOMOBILE · VITRINE</span><h3>Automobile premium</h3><p>Catalogue, fiches et demande de réservation.</p></div><a href="/demos/reservation"><ArrowUpRight/></a></div></article><article className="project-card"><div className="project-visual project-hotel"><div className="mock-browser"><div className="browser-bar"><i/><i/><i/><span>maison.ma</span></div><div className="mock-content"><span className="mock-kicker">A PLACE TO FEEL</span><strong>Stay a little<br/>longer.</strong><small>Hospitalité et réservation.</small><b>DÉCOUVRIR ↗</b></div></div></div><div className="project-info"><div><span>HOSPITALITY · BOOKING</span><h3>Maison d'ailleurs</h3><p>Une expérience pensée pour l'accueil.</p></div><a href="/demos/site-vitrine"><ArrowUpRight/></a></div></article><article className="project-card"><div className="project-visual project-shop"><div className="mock-browser"><div className="browser-bar"><i/><i/><i/><span>atelier.ma</span></div><div className="mock-content"><span className="mock-kicker">OBJECTS WITH SOUL</span><strong>Less, but<br/>better.</strong><small>Une boutique au service du produit.</small><b>SHOP NOW ↗</b></div></div></div><div className="project-info"><div><span>COMMERCE · E-SHOP</span><h3>Atelier N°8</h3><p>Une boutique en ligne minimaliste.</p></div><a href="/demos/e-commerce"><ArrowUpRight/></a></div></article></div></section>
+  <section className="manifesto"><div className="manifesto-inner"><SectionLabel>NOTRE CONVICTION</SectionLabel><p>Votre site n'est pas une simple vitrine.<br/>C'est un outil pour <em>inspirer confiance,</em><br/>faire connaître et <em>faire grandir.</em></p><div className="manifesto-sign">BM<span>.</span> <small>WEB AGENCY</small></div></div></section>
+  <section className="section pricing" id="tarifs"><div className="section-heading"><div><SectionLabel>DES TARIFS LISIBLES</SectionLabel><h2>Un budget clair.<br/><em>Un projet solide.</em></h2></div><p>Ces formules donnent un premier repère. Le devis final dépend du périmètre et des fonctionnalités réellement nécessaires.</p></div><div className="pricing-grid">{plans.map(plan=><article className={`price-card ${plan.featured?"featured":""}`} key={plan.name}>{plan.featured&&<span className="popular">RECOMMANDÉ</span>}<span className="plan-name">{plan.name}</span><p>{plan.desc}</p><div className="price"><strong>{plan.price}</strong><span>DH</span></div><div className="price-divider"/><ul>{plan.features.map(item=><li key={item}><Check size={15}/>{item}</li>)}</ul><a className={plan.featured?"button button-gold":"button button-outline"} href={`${wa}%20Je%20souhaite%20un%20devis%20pour%20l'offre%20${encodeURIComponent(plan.name)}.`}>Demander un devis <ArrowUpRight size={15}/></a></article>)}</div><p className="pricing-footnote">Prix indicatifs en dirhams marocains. Nom de domaine, hébergement, licences et services tiers sont précisés séparément dans le devis.</p></section>
+  <section className="section approach" id="approche"><div className="section-heading"><div><SectionLabel>NOTRE MÉTHODE</SectionLabel><h2>Simple, de l'idée<br/><em>à la mise en ligne.</em></h2></div><p>Un processus transparent avec des étapes claires et des échanges directs.</p></div><div className="process-list">{steps.map(([n,t,d])=><article className="process-item" key={n}><span className="process-number">{n}</span><h3>{t}</h3><p>{d}</p><ArrowUpRight size={18}/></article>)}</div><div className="values-row"><div><ShieldCheck/><strong>Fiable & sécurisé</strong><span>Des bases propres dès le départ.</span></div><div><Rocket/><strong>Rapide & performant</strong><span>Une expérience fluide sur chaque écran.</span></div><div><Sparkles/><strong>Fait avec intention</strong><span>Chaque détail a sa raison d'être.</span></div></div></section>
+  <section className="section faq" id="faq"><div className="section-heading"><div><SectionLabel>QUESTIONS FRÉQUENTES</SectionLabel><h2>Avant de se lancer,<br/><em>quelques réponses.</em></h2></div><p>Vous avez une question particulière ? Écrivez-nous directement, nous vous répondrons avec plaisir.</p></div><div className="faq-list">{faqs.map(([q,a])=><details key={q}><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div></section>
+  <section className="contact-section" id="contact"><div className="contact-glow"/><div className="contact-content"><SectionLabel>VOTRE PROJET COMMENCE ICI</SectionLabel><h2>Parlons de votre idée.<br/><em>On construit la suite.</em></h2><p>Expliquez-nous ce que vous souhaitez créer. Nous reviendrons vers vous pour échanger sur les possibilités, le budget et les prochaines étapes.</p><a className="button button-gold button-large" href={wa} target="_blank" rel="noreferrer">Discuter sur WhatsApp <ArrowUpRight size={17}/></a><span className="contact-note">Premier échange sans engagement · 06 77 76 12 64</span></div><div className="contact-side">LET'S BUILD<br/><span>WHAT'S NEXT.</span><b>BM.</b></div></section>
+  <footer className="footer"><a className="brand" href="#"><span className="brand-mark">BM<span>.</span></span><span className="brand-caption">WEB AGENCY</span></a><p>Des expériences web qui font la différence.</p><div className="footer-right"><a href="#expertises">Expertises</a><a href="#catalogue">Solutions</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BM Web Agency. Tous droits réservés.</span><span>CONÇU AVEC INTENTION AU MAROC <span className="gold">✳</span></span><a href="#">Retour en haut ↑</a></div></footer>
+ </main>;
 }
+function SectionLabel({children}:{children:React.ReactNode}){return <div className="section-label"><span/>{children}</div>}
