@@ -3,16 +3,16 @@ import Link from "next/link";
 import { ArrowUpRight, ArrowRight, CarFront, Check, MessageCircle, ShieldCheck, Smartphone, Sparkles } from "lucide-react";
 
 const styles = [
- {slug:"mario",n:"01",name:"PRESTIGE CARS",type:"Simple & efficace",desc:"Un site direct : les voitures, les tarifs et le contact sont visibles rapidement.",tag:"VITRINE"},
- {slug:"bentchich",n:"02",name:"PRESTIGE CARS",type:"Réservation en ligne",desc:"Un parcours guidé avec dates, lieu de départ et recherche de véhicule.",tag:"BOOKING"},
- {slug:"ameno",n:"03",name:"PRESTIGE CARS",type:"Premium & élégant",desc:"Une présentation haut de gamme pour valoriser les véhicules et l'image de marque.",tag:"PREMIUM"},
- {slug:"hbs",n:"04",name:"PRESTIGE CARS",type:"Catalogue automobile",desc:"Une flotte organisée pour comparer les modèles et leurs caractéristiques.",tag:"FLOTTE"},
- {slug:"src",n:"05",name:"PRESTIGE CARS",type:"Business & conversion",desc:"Un site professionnel avec services, avantages et appels à l'action.",tag:"BUSINESS"},
- {slug:"rouling",n:"06",name:"PRESTIGE CARS",type:"Vitrine moderne",desc:"Une expérience claire qui met en avant l'agence et ses véhicules.",tag:"MODERNE"},
- {slug:"nouhad",n:"07",name:"PRESTIGE CARS",type:"Créatif & visuel",desc:"Une direction artistique affirmée avec une mise en page plus audacieuse.",tag:"CRÉATIF"},
- {slug:"mounted",n:"08",name:"PRESTIGE CARS",type:"Luxe automobile",desc:"Un univers sombre et raffiné pour une clientèle à la recherche de prestige.",tag:"LUXE"},
- {slug:"nhari",n:"09",name:"PRESTIGE CARS",type:"Catalogue & tarifs",desc:"Les modèles, les catégories et les prix au centre de l'expérience.",tag:"CATALOGUE"},
- {slug:"ibram",n:"10",name:"PRESTIGE CARS",type:"Flotte & réservation",desc:"Une page d'accueil orientée recherche avec accès rapide aux véhicules.",tag:"RÉSERVATION"}
+ {slug:"mario",n:"01",name:"PRESTIGE CARS ex 1",type:"Simple & efficace",desc:"Un site direct : les voitures, les tarifs et le contact sont visibles rapidement.",tag:"VITRINE"},
+ {slug:"bentchich",n:"02",name:"PRESTIGE CARS ex 2",type:"Réservation en ligne",desc:"Un parcours guidé avec dates, lieu de départ et recherche de véhicule.",tag:"BOOKING"},
+ {slug:"ameno",n:"03",name:"PRESTIGE CARS ex 3",type:"Premium & élégant",desc:"Une présentation haut de gamme pour valoriser les véhicules et l'image de marque.",tag:"PREMIUM"},
+ {slug:"hbs",n:"04",name:"PRESTIGE CARS ex 4",type:"Catalogue automobile",desc:"Une flotte organisée pour comparer les modèles et leurs caractéristiques.",tag:"FLOTTE"},
+ {slug:"src",n:"05",name:"PRESTIGE CARS ex 5",type:"Business & conversion",desc:"Un site professionnel avec services, avantages et appels à l'action.",tag:"BUSINESS"},
+ {slug:"rouling",n:"06",name:"PRESTIGE CARS ex 6",type:"Vitrine moderne",desc:"Une expérience claire qui met en avant l'agence et ses véhicules.",tag:"MODERNE"},
+ {slug:"nouhad",n:"07",name:"PRESTIGE CARS ex 7",type:"Créatif & visuel",desc:"Une direction artistique affirmée avec une mise en page plus audacieuse.",tag:"CRÉATIF"},
+ {slug:"mounted",n:"08",name:"PRESTIGE CARS ex 8",type:"Luxe automobile",desc:"Un univers sombre et raffiné pour une clientèle à la recherche de prestige.",tag:"LUXE"},
+ {slug:"nhari",n:"09",name:"PRESTIGE CARS ex 9",type:"Catalogue & tarifs",desc:"Les modèles, les catégories et les prix au centre de l'expérience.",tag:"CATALOGUE"},
+ {slug:"ibram",n:"10",name:"PRESTIGE CARS ex 10",type:"Flotte & réservation",desc:"Une page d'accueil orientée recherche avec accès rapide aux véhicules.",tag:"RÉSERVATION"}
 ];
 const wa="https://wa.me/212677761264?text=Bonjour%20BM%20Web%20Agency%2C%20je%20souhaite%20cr%C3%A9er%20un%20site%20de%20location%20de%20voitures.";
 export default function Home(){return <main className="auto-home agency-home">
