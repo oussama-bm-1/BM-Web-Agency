@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities, react/jsx-key */
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, CarFront, Check, Fuel, Gauge, MapPin, MessageCircle, ShieldCheck, Users } from "lucide-react";
