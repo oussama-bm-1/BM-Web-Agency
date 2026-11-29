@@ -1,6 +1,7 @@
+/* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { agencyServices } from "../../data/services";
 
 export function generateStaticParams(){return agencyServices.map((service)=>({slug:service.slug}));}
