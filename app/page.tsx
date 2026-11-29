@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { ArrowUpRight, CarFront, Check, ChevronRight, MessageCircle, ShieldCheck, Smartphone, Zap } from "lucide-react";
 
