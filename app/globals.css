@@ -185,3 +185,26 @@
 .pc-footer-bottom span,.pc-footer-bottom a{font-size:8px;letter-spacing:.8px;color:#a5aaa2}
 @media(max-width:800px){.pc-demo-header{padding:0 5%;height:68px}.pc-demo-header nav{gap:12px}.pc-demo-header nav a{font-size:8px}.pc-demo-header-cta{padding:10px 12px;font-size:8px}.pc-demo-booking{display:block;padding:17px 5%}.pc-demo-booking form{justify-content:stretch;display:grid;grid-template-columns:1fr 1fr;margin-top:13px}.pc-demo-booking label{padding:8px;border:1px solid #d0cdc3}.pc-demo-booking form>a{justify-content:center;grid-column:1/-1}.pc-review-grid{grid-template-columns:1fr}.pc-review-grid article{min-height:0}.pc-demo-reviews{padding:48px 6%}.pc-footer-main{grid-template-columns:1fr 1fr;gap:25px}.pc-footer-map{grid-column:1/-1;height:220px}.pc-footer-bottom{flex-wrap:wrap;padding:15px 0}.pc-footer-bottom span{width:100%}}
 @media(max-width:480px){.pc-demo-header nav{display:none}.pc-demo-header-cta{margin-left:auto}.pc-demo-brand{font-size:19px}.pc-footer-main{grid-template-columns:1fr}.pc-footer-map{grid-column:auto}.pc-demo-booking form{grid-template-columns:1fr}.pc-demo-booking form>a{grid-column:auto}}
+
+/* Shared top navigation: visible immediately under the brand header on every demo */
+.dc-extra-nav{position:relative;z-index:5;min-height:54px;height:auto;padding:12px 18px;gap:clamp(12px,3vw,38px);flex-wrap:wrap;background:#171b18;border-bottom:1px solid #ffffff18}
+.dc-extra-nav a{font-size:9px;font-weight:700;letter-spacing:1.15px;white-space:nowrap}
+@media(max-width:520px){.dc-extra-nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;gap:22px;padding:15px 16px}.dc-extra-nav a{font-size:8px;flex:none}}
+.dc-car-photo img{object-fit:cover;object-position:center}
+
+/* BM Web Agency price tiers */
+.auto-pricing{padding:105px 10%;background:#111414;border-top:1px solid var(--line)}
+.auto-pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.auto-pricing-grid article{padding:28px 25px;background:#171b1b;border:1px solid #343832;display:flex;flex-direction:column;min-width:0}
+.auto-pricing-grid article.featured{border-color:#c6a66b;transform:translateY(-8px);background:linear-gradient(155deg,#24241e,#171b1b)}
+.auto-pricing-grid article>span{font-size:8px;letter-spacing:2px;color:#c6a66b;font-weight:800}
+.auto-pricing-grid h3{font:600 22px var(--display);margin:20px 0 12px}
+.auto-pricing-grid strong{font:700 34px var(--display);color:#ead7b2;letter-spacing:-1px}
+.auto-pricing-grid strong small{font-size:12px}
+.auto-pricing-grid article>p{font-size:10px;line-height:1.8;color:#a5a79f;min-height:55px}
+.auto-pricing-grid ul{list-style:none;padding:15px 0;margin:8px 0 22px;border-top:1px solid #ffffff1b;display:grid;gap:12px}
+.auto-pricing-grid li{font-size:10px;color:#d0d0c8}
+.auto-pricing-grid li:before{content:'✓';color:#c6a66b;margin-right:9px}
+.auto-pricing-grid article>a{margin-top:auto;padding:14px 12px;text-align:center;background:#c6a66b;color:#161814;font-size:9px;font-weight:800}
+.auto-pricing-note{font-size:9px;color:#888;margin:22px 0 0}
+@media(max-width:850px){.auto-pricing{padding:75px 7%}.auto-pricing-grid{grid-template-columns:1fr}.auto-pricing-grid article.featured{transform:none}.auto-pricing-grid article>p{min-height:0}}
