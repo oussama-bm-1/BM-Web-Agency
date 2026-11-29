@@ -112,3 +112,18 @@
 .dc-extra-footer>b{font-size:19px;letter-spacing:-1px}.dc-extra-footer>b i{color:#c9ad7a;font-style:normal}
 .dc-extra-footer span,.dc-extra-footer a{font-size:8px;letter-spacing:1px;color:#a8aaa3}
 @media(max-width:760px){.dc-extra-services,.dc-extra-about,.dc-extra-faq,.dc-extra-contact{padding:45px 6%}.dc-extra-service-grid{grid-template-columns:1fr 1fr}.dc-extra-service-grid article:nth-child(3){border-left:1px solid #d9d9d1}.dc-extra-about,.dc-extra-faq{grid-template-columns:1fr;gap:15px}.dc-extra-contact{display:block}.dc-extra-contact a{width:max-content;max-width:100%;white-space:normal;margin-top:18px}.dc-extra-footer{padding:22px 6%;flex-wrap:wrap}.dc-extra-footer span{display:none}}
+
+
+/* Vehicle photo cards + shared navigation */
+.dc-car-photo{background-size:cover!important;background-position:center!important}
+.dc-car-photo>svg{opacity:.13;filter:drop-shadow(0 8px 12px #0005)}
+.dc-car-photo.photo-0{background-image:linear-gradient(0deg,#101a23a8,#101a2310),url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85')!important}
+.dc-car-photo.photo-1{background-image:linear-gradient(0deg,#101a23a8,#101a2310),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85')!important}
+.dc-car-photo.photo-2{background-image:linear-gradient(0deg,#101a23a8,#101a2310),url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85')!important}
+.dc-car-photo.photo-3{background-image:linear-gradient(0deg,#101a23a8,#101a2310),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85')!important}
+.dc-car-photo.photo-4{background-image:linear-gradient(0deg,#101a23a8,#101a2310),url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85')!important}
+.dc-car-photo.photo-5{background-image:linear-gradient(0deg,#101a23a8,#101a2310),url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=85')!important}
+.dc-extra-nav{height:48px;display:flex;justify-content:center;align-items:center;gap:34px;background:#171b18;color:#e8e6dd}
+.dc-extra-nav a{font-size:8px;letter-spacing:1px;color:#c9ad7a}
+.dc-extra-nav a:hover{color:white}
+@media(max-width:760px){.dc-extra-nav{gap:0;justify-content:space-around;padding:0 3%}.dc-extra-nav a{font-size:7px;letter-spacing:0}}
