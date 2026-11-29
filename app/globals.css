@@ -208,3 +208,57 @@
 .auto-pricing-grid article>a{margin-top:auto;padding:14px 12px;text-align:center;background:#c6a66b;color:#161814;font-size:9px;font-weight:800}
 .auto-pricing-note{font-size:9px;color:#888;margin:22px 0 0}
 @media(max-width:850px){.auto-pricing{padding:75px 7%}.auto-pricing-grid{grid-template-columns:1fr}.auto-pricing-grid article.featured{transform:none}.auto-pricing-grid article>p{min-height:0}}
+
+
+/* Mario Cars faithful reference recreation */
+.theme-mario{background:#080b0a;color:#f6f6f6;font-family:Arial,Helvetica,sans-serif}
+.mario-site{background:#080b0a;color:#fff;min-height:100vh}
+.mario-site-header{height:40px;background:#030404;display:flex;align-items:center;justify-content:space-between;padding:0 6.5%;position:relative;z-index:2}
+.mario-logo,.mario-footer-logo{font-size:8px;font-weight:900;font-style:italic;letter-spacing:-.5px;color:#fff;transform:skew(-12deg)}
+.mario-logo span,.mario-footer-logo span{color:#ef172d}
+.mario-site-header nav{display:flex;gap:20px;align-items:center}
+.mario-site-header nav a{font:7px Georgia,serif;color:#eee}
+.mario-site-header nav a.active{color:#f1162b}
+.mario-site-hero{height:355px;position:relative;display:flex;flex-direction:column;align-items:center;padding-top:32px;background:linear-gradient(180deg,#05070730,#05070720 58%,#050707b0),url('https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1920%2Cfit%3Dcrop/dOqaPWZ025IoMqJp/chatgpt-image-21-mai-2026-23_46_56-hkDIIA4s9VOmCuiy.png') center 47%/cover}
+.mario-site-hero h1{text-align:center;font-size:23px;line-height:1.25;font-weight:800;margin:0 0 57px;text-shadow:0 2px 8px #000}
+.mario-site-hero>a{border-radius:30px;background:#fff;color:#111;font-size:7px;font-weight:700;padding:8px 16px}
+.mario-hero-notes{position:absolute;bottom:54px;left:0;right:0;display:flex;justify-content:space-evenly;font-size:7px;font-weight:700;text-shadow:0 1px 5px #000}
+.mario-fleet{background:#090c0b;padding:23px 4% 38px}
+.mario-section-title{text-align:center;margin-bottom:19px}
+.mario-section-title small{font-size:6px;font-weight:800}
+.mario-section-title h2{font-size:17px;color:#f10d28;margin:5px 0 0;font-weight:800}
+.mario-fleet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 20px;max-width:620px;margin:auto}
+.mario-fleet-card{text-align:center;min-width:0}
+.mario-fleet-card img{width:100%;height:125px;object-fit:contain;mix-blend-mode:screen;display:block}
+.mario-fleet-card h3{font-size:17px;color:#f10d28;margin:2px 0 0;font-weight:800}
+.mario-booking-section{background:#030404;padding:20px 12px 16px;display:flex;justify-content:center}
+.mario-booking-form{width:147px;background:#fff;border:2px solid #ef2530;border-radius:7px;padding:9px;color:#111;display:grid;gap:6px}
+.mario-booking-form label{display:grid;gap:4px;font-size:6px;font-weight:700}
+.mario-booking-form input,.mario-booking-form select{width:100%;height:20px;border:1px solid #ddd;border-radius:5px;background:#fff;padding:0 6px;font-size:6px;color:#333}
+.mario-booking-form button{height:21px;border:0;border-radius:5px;background:#d9232b;color:white;font-size:6px;font-weight:800}
+.mario-service-section{background:#090c0b;padding:28px 9% 45px}
+.mario-service-section>h2{text-align:center;font:23px Georgia,serif;color:#f1162b;margin:0 0 30px}
+.mario-service-content{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;max-width:680px;margin:auto}
+.mario-service-list{display:grid;gap:24px}
+.mario-service-list article b{font-size:9px;color:#f1162b}
+.mario-service-list article p,.mario-service-list li{font-size:7px;line-height:1.55;color:#f2f2f2;margin:5px 0}
+.mario-service-list ul{padding-left:13px;margin:2px 0}
+.mario-service-content>img{width:100%;height:182px;object-fit:cover;border-radius:0 0 9px 9px}
+.mario-faq{background:#090c0b;padding:26px 8% 38px}
+.mario-faq>h2{text-align:center;font:20px Georgia,serif;color:#f1162b;margin:0 0 24px}
+.mario-faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 34px;max-width:700px;margin:auto}
+.mario-faq-grid article b{font-size:7px}
+.mario-faq-grid article p{font-size:6.5px;line-height:1.65;color:#e1e1e1;margin:7px 0 0}
+.mario-reviews{min-height:175px;background:linear-gradient(#0007,#0009),url('https://images.unsplash.com/photo-1530846918213-31dccd209554?auto=format&fit=crop&w=1920') center/cover;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;padding:28px 8%;text-align:center}
+.mario-reviews article>div{font-size:13px;letter-spacing:2px;color:white}
+.mario-reviews article p{font-size:7px;line-height:1.7;color:#fff;max-width:270px;margin:10px auto}
+.mario-reviews article b{font-size:7px}
+.mario-footer{background:#020303;padding:22px 6% 10px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:20px;position:relative}
+.mario-footer-logo{font-size:15px;align-self:start}
+.mario-footer>div:not(:first-child){display:grid;align-content:start;gap:8px}
+.mario-footer>div>b{font-size:7px}
+.mario-footer a,.mario-footer p{font-size:6px;line-height:1.6;color:#eee;margin:0;overflow-wrap:anywhere}
+.mario-footer>small{grid-column:1/-1;text-align:right;font-size:6px;color:#aaa;margin-top:5px}
+.mario-floating-wa{position:fixed;z-index:10;right:14px;bottom:14px;width:35px;height:35px;border-radius:50%;background:#00a884;color:white;display:grid;place-items:center;font-size:21px;box-shadow:0 2px 9px #0008}
+@media(min-width:900px){.mario-site-header{height:58px;padding:0 7%}.mario-logo{font-size:12px}.mario-site-header nav{gap:30px}.mario-site-header nav a{font-size:10px}.mario-site-hero{height:min(650px,55vw);padding-top:55px}.mario-site-hero h1{font-size:42px;margin-bottom:75px}.mario-site-hero>a{font-size:10px;padding:12px 22px}.mario-hero-notes{font-size:10px;bottom:75px}.mario-fleet{padding:42px 7% 65px}.mario-section-title small{font-size:9px}.mario-section-title h2{font-size:28px}.mario-fleet-grid{max-width:1000px;gap:55px 50px}.mario-fleet-card img{height:230px}.mario-fleet-card h3{font-size:25px}.mario-booking-form{width:300px;padding:18px;gap:10px}.mario-booking-form label{font-size:10px}.mario-booking-form input,.mario-booking-form select{height:34px;font-size:10px}.mario-booking-form button{height:36px;font-size:10px}.mario-service-section{padding:65px 10%}.mario-service-section>h2{font-size:36px}.mario-service-content{gap:70px}.mario-service-list article b{font-size:14px}.mario-service-list article p,.mario-service-list li{font-size:11px}.mario-service-content>img{height:300px}.mario-faq{padding:60px 10%}.mario-faq>h2{font-size:30px}.mario-faq-grid{gap:28px 55px}.mario-faq-grid article b{font-size:11px}.mario-faq-grid article p{font-size:10px}.mario-reviews{min-height:260px}.mario-reviews article>div{font-size:20px}.mario-reviews article p{font-size:10px}.mario-reviews article b{font-size:10px}.mario-footer{padding:35px 7% 18px;gap:35px}.mario-footer-logo{font-size:21px}.mario-footer>div>b{font-size:10px}.mario-footer a,.mario-footer p{font-size:9px}.mario-footer>small{font-size:8px}}
+@media(max-width:520px){.mario-site-header{padding:0 4%;height:42px}.mario-site-header nav{gap:10px}.mario-site-header nav a{font-size:6px}.mario-site-hero{height:330px;background-position:center center}.mario-site-hero h1{font-size:21px;margin-bottom:48px}.mario-hero-notes{bottom:40px;font-size:6px}.mario-fleet-grid{gap:28px 10px}.mario-fleet-card img{height:100px}.mario-fleet-card h3{font-size:15px}.mario-service-section{padding:30px 7%}.mario-service-content{gap:18px}.mario-service-content>img{height:150px}.mario-faq{padding:25px 6%}.mario-faq-grid{gap:17px 15px}.mario-reviews{padding:22px 5%;gap:15px;min-height:165px}.mario-footer{grid-template-columns:1fr 1fr;gap:22px 15px;padding:22px 6%}.mario-footer-logo{font-size:14px}}
