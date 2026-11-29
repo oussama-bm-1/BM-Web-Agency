@@ -1,6 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
-import { ArrowUpRight, CarFront, Check, ChevronRight, MessageCircle, ShieldCheck, Smartphone, Zap } from "lucide-react";
+import { ArrowUpRight, CarFront, Check, MessageCircle, ShieldCheck, Smartphone } from "lucide-react";
 
 const styles = [
  {slug:"mario",n:"01",name:"Mario Cars",type:"Simple & efficace",desc:"Un site direct : les voitures, les tarifs et le contact sont visibles rapidement.",tone:"sand",tag:"VITRINE"},
