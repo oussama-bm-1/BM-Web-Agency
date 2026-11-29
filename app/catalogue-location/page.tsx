@@ -1,5 +1,7 @@
+"use client";
+
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, CalendarDays, CarFront, Check, MapPin, ShieldCheck, Sparkles, Star } from "lucide-react";
+import { ArrowUpRight, CalendarDays, CarFront, Check, MapPin } from "lucide-react";
 
 const references = [
   { name: "Mario Cars", url: "https://mariocars.ma/", style: "Vitrine directe", note: "Accueil clair, flotte visible, services et contact WhatsApp.", type: "Simple & efficace" },
